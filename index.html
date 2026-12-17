@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON RUSH 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container"></div>
+
+  <div class="hud">
+    <div class="brand">⚡ NEON RUSH</div>
+    <div class="stats">
+      <div class="stat">SCORE <span id="score">0</span></div>
+      <div class="stat">COINS <span id="coins">0</span></div>
+      <div class="stat">BEST <span id="best">0</span></div>
+    </div>
+  </div>
+
+  <div id="start-screen" class="screen">
+    <div class="panel">
+      <div class="logo">NEON <span>RUSH</span></div>
+      <p>THE ULTIMATE RUNNER EXPERIENCE</p>
+      <button id="start-btn">START RUNNING ▶</button>
+      <div class="instructions">
+        ← → Move &nbsp; | &nbsp; ↑ Jump &nbsp; | &nbsp; ↓ Slide
+      </div>
+    </div>
+  </div>
+
+  <div id="game-over" class="screen hidden">
+    <div class="panel">
+      <h1>GAME OVER</h1>
+      <p>Your adventure has ended!</p>
+      <h2>Score: <span id="final-score">0</span></h2>
+      <button id="restart-btn">PLAY AGAIN ↻</button>
+    </div>
+  </div>
+
+  <div class="mobile-controls">
+    <button data-action="left">◀</button>
+    <button data-action="jump">▲</button>
+    <button data-action="slide">▼</button>
+    <button data-action="right">▶</button>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
